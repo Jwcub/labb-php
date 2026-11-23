@@ -1,0 +1,43 @@
+<mxfile host="65bd71144e">
+    <diagram id="ywygDmjyPw_eGpfVGqgE" name="Page-1">
+        <mxGraphModel dx="707" dy="704" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="ugPvNpapssvUGUzXBnts-1" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;rounded=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;h1&gt;&lt;font style=&quot;font-size: 16px; line-height: 100%;&quot;&gt;Bucketlist&lt;/font&gt;&lt;/h1&gt;" vertex="1">
+                    <mxGeometry height="238" width="330" x="40" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="ugPvNpapssvUGUzXBnts-3" parent="ugPvNpapssvUGUzXBnts-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;- db : mysqli&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="20" width="330" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="ugPvNpapssvUGUzXBnts-5" parent="ugPvNpapssvUGUzXBnts-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;- name : string&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="20" width="330" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="ugPvNpapssvUGUzXBnts-9" parent="ugPvNpapssvUGUzXBnts-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;- description : string&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="20" width="330" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="ugPvNpapssvUGUzXBnts-10" parent="ugPvNpapssvUGUzXBnts-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;- priority : number&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="20" width="330" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="ugPvNpapssvUGUzXBnts-11" parent="ugPvNpapssvUGUzXBnts-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;- created_at : datetime&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="20" width="330" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="ugPvNpapssvUGUzXBnts-6" parent="ugPvNpapssvUGUzXBnts-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="330" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="ugPvNpapssvUGUzXBnts-8" parent="ugPvNpapssvUGUzXBnts-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;+ constructor&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="20" width="330" y="158" as="geometry"/>
+                </mxCell>
+                <mxCell id="ugPvNpapssvUGUzXBnts-12" parent="ugPvNpapssvUGUzXBnts-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;+ getGoals(): array&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="20" width="330" y="178" as="geometry"/>
+                </mxCell>
+                <mxCell id="ugPvNpapssvUGUzXBnts-13" parent="ugPvNpapssvUGUzXBnts-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;+ addGoal(name, description, priority) : bool&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="20" width="330" y="198" as="geometry"/>
+                </mxCell>
+                <mxCell id="ugPvNpapssvUGUzXBnts-14" parent="ugPvNpapssvUGUzXBnts-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;+ deleteGoal(id: int) :&amp;nbsp; bool&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="20" width="330" y="218" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
