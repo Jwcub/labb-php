@@ -11,7 +11,9 @@
 </head>
 <body>
     <div class="container">
-        <header class="text-center">
-            <h1>Min Bucketlist</h1>
-        </header>
-        <main>
+        <div class="row justify-content-center">
+            <div class="col-12 md:col-10 lg:col-8">
+                <header class="text-center">
+                    <h1>Laboration 2</h1>
+                </header>
+                <main>
