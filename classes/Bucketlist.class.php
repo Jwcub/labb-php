@@ -39,6 +39,13 @@ class Bucketlist {
         return mysqli_query($this->db, $sql);
     }
 
+    public function deleteGoal(int $id): bool 
+    {
+        $sql = "DELETE FROM bucketlist WHERE id = '$id'; ";
+
+        return mysqli_query($this->db, $sql);
+    }
+
     // Set & Get methods
     public function getName(): string 
     {

@@ -19,16 +19,13 @@
 
                     <ul class="nav nav-pills">
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Active</a>
+                            <a class="nav-link <?= ($currentPage == 'homepage') ? 'active' : '' ?>" href="index.php">Startsida</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Link</a>
+                            <a class="nav-link <?= ($currentPage == 'bucketlist') ? 'active' : '' ?>" href="bucketlist.php">Bucketlist</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Link</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                            <a class="nav-link <?= ($currentPage == 'ai') ? 'active' : '' ?>" href="ai.php">AI</a>
                         </li>
                     </ul>
 

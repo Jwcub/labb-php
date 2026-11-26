@@ -1,8 +1,37 @@
 <?php 
 $title = "Startsida";
+$currentPage = "bucketlist";
+
 include("includes/header.php"); 
 
 $bucketlist = new Bucketlist;
+
+// Radera mål
+if (isset($_POST['delete'])) {
+    $id = (int)$_POST['delete'];
+    if ($bucketlist->deleteGoal($id)) {
+        $goalDeleted = true;
+    } else {
+        $goalDeleted = false;
+    }
+}
+
+// Lägg till mål
+if(isset($_POST['name'])){
+    // Läs in formulärdata
+    $name = $_POST['name'];
+    $description = $_POST['description'];
+    $priority = $_POST['priority'];
+
+    if($bucketlist->addGoal($name, $description, $priority)) 
+        {
+            $goalAdded = true;
+        } else 
+        {
+            $goalAdded = false;
+        }
+};
+
 $myGoals = $bucketlist->getGoals();
 ?>
 
@@ -28,34 +57,33 @@ $myGoals = $bucketlist->getGoals();
             </div>
             <div class="d-flex w-100 justify-content-between">
                 <p class="mb-1"><?= $goal['description'] ?></p>
-                <button type="button" class="theme-danger btn-subtle btn-sm">
-                    Radera
-                </button>
-
+                <form method="post">
+                    <button type="submit" name="delete" class="theme-danger btn-subtle btn-sm" value="<?= $goal['id'] ?>">
+                        Radera
+                    </button>
+                </form>
             </div>
         </a>
 
-        <?php
+        <?php 
+        }
+        // Skriv ut meddelande för radering
+        if (isset($_POST['delete'])) {
+        if($goalDeleted)
+        {
+            echo "<div class='alert theme-success my-6' role='alert'>
+                    <p>Mål radderat</p>
+                </div>";
+        }
+        else {
+            echo "<div class='alert theme-warning my-6' role='alert'>
+                    <p>Målet kunde inte tas bort</p>
+                </div>";
+        };
         }
         ?>
+
     </div>
-
-    <?php 
-    if(isset($_POST['name'])){
-        // Läs in formulärdata
-        $name = $_POST['name'];
-        $description = $_POST['description'];
-        $priority = $_POST['priority'];
-
-        if($bucketlist->addGoal($name, $description, $priority)) 
-            {
-                $goalAdded = true;
-            } else 
-            {
-                $goalAdded = false;
-            }
-        };        
-    ?>
 </section>
 
 <section class="bg-2 p-8 my-10 border rounded-4">
@@ -84,6 +112,7 @@ $myGoals = $bucketlist->getGoals();
         <?php
         if(isset($_POST['name']))
             {
+                // Skriv ut meddelande för lägga till mål
                 if($goalAdded)
                 {
                     echo "<div class='alert theme-success' role='alert'>

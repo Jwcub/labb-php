@@ -1,5 +1,7 @@
 <?php 
 $title = "Startsida";
+$currentPage = "homepage";
+
 include("includes/header.php"); 
 
 $bucketlist = new Bucketlist;
