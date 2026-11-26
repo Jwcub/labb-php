@@ -3,9 +3,6 @@ $title = "Startsida";
 $currentPage = "homepage";
 
 include("includes/header.php"); 
-
-$bucketlist = new Bucketlist;
-$myGoals = $bucketlist->getGoals();
 ?>
 
 <section>
