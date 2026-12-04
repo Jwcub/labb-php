@@ -54,6 +54,8 @@ class Bucketlist {
 
     public function setName(string $name): bool 
     {
+        $name = trim($name);
+
         if($name != "")
             {
                 $this->name = $this->db->real_escape_string($name);
@@ -69,6 +71,8 @@ class Bucketlist {
 
     public function setDescription(string $description): bool 
     {
+        $description = trim($description);
+
         if($description != "")
             {
                 $this->description = $this->db->real_escape_string($description);

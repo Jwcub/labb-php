@@ -25,6 +25,7 @@ if(isset($_POST['name'])){
 
     if($bucketlist->addGoal($name, $description, $priority)) 
         {
+            $bucketlist->getGoals();
             $goalAdded = true;
         } else 
         {
@@ -47,7 +48,12 @@ $myGoals = $bucketlist->getGoals();
         <a class="list-group-item list-group-item-action flex-column align-items-start">
             <div class="d-flex w-100 justify-content-between">
                 <h3 class="mb-1"><?= $goal['name'] ?></h3>
-                <small>Tillagd:  
+                <small>
+                    Prioritet:
+                    <?= $goal['priority'] ?>
+                </small>
+                <small>
+                    Tillagd:  
                     <?php
                         $timestamp = $goal['created_at'];
                         $date = new DateTimeImmutable($timestamp);
