@@ -45,7 +45,7 @@ $myGoals = $bucketlist->getGoals();
         foreach($myGoals as $goal) {
         ?>
 
-        <a class="list-group-item list-group-item-action flex-column align-items-start">
+        <div class="list-group-item list-group-item-action flex-column align-items-start">
             <div class="d-flex w-100 justify-content-between">
                 <h3 class="mb-1"><?= $goal['name'] ?></h3>
                 <small>
@@ -69,7 +69,7 @@ $myGoals = $bucketlist->getGoals();
                     </button>
                 </form>
             </div>
-        </a>
+        </div>
 
         <?php 
         }
@@ -109,7 +109,7 @@ $myGoals = $bucketlist->getGoals();
     </div>
     <div class="col-12">
         <label for="description" class="form-label">Beskrivning</label>
-        <textarea name="description" class="form-control"></textarea>
+        <textarea name="description" id="description" class="form-control"></textarea>
     </div>
     <div class="col-12">
         <button type="submit" class="btn-solid theme-primary">Lägg till mål</button>
@@ -134,7 +134,6 @@ $myGoals = $bucketlist->getGoals();
         ?>
     </div>
     </form>
-</div>
-
+</section>
 
 <?php include("includes/footer.php"); ?>

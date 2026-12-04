@@ -13,3 +13,5 @@ include("includes/header.php");
 
     <p>Funktionaliteten för "Bucketlist" styrs via klassen "Bucketlist" som bland annat innehåller metoder för lägga till och radera mål. Målen skrivs ut i ordning efter prioritet, där högst prioriterade mål läggs högst upp. I utvecklingen finns viss kontroll för att förhindra SQL-injections samt kontroll att formuläret är korrekt ifyllt.</p>
 </section>
+
+<?php include("includes/footer.php"); ?>
